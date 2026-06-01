@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Curl Up & Dye | Premium Hair Salon & Stylists in Branson, MO</title>
+    
+    <!-- Design & Aesthetic Typography Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    
+    <!-- Production Tailwind Engine Global Integration -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "brand-gold": "#d4af37",
+                        "brand-accent": "#ffe088",
+                        "surface-dark": "#131313",
+                        "panel-dark": "#1c1b1b",
+                        "border-gold": "#4d4635"
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        body: ["Hanken Grotesk", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .smooth-transition { transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        
+        /* Shimmering Text Effects for Signature Aesthetic */
+        @keyframes shimmer { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }
+        .text-shimmer {
+            background: linear-gradient(110deg, #d4af37 20%, #fff 50%, #d4af37 80%);
+            background-size: 200% auto;
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: shimmer 6s linear infinite;
+        }
+
+        /* Fluid Entrance Timings */
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade-in { opacity: 0; animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        .delay-1 { animation-delay: 0.2s; }
+        .delay-2 { animation-delay: 0.4s; }
+        .delay-3 { animation-delay: 0.6s; }
+    </style>
+</head>
+<body class="bg-[#0b0b0b] text-[#e5e2e1] font-body antialiased min-h-screen flex flex-col overflow-x-hidden scroll-smooth">
+
+    <!-- FLOATING BLURRED HEADER -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-[#131313]/80 backdrop-blur-md border-b border-neutral-800/80 flex justify-between items-center px-6 md:px-16 py-4 max-w-screen-2xl mx-auto smooth-transition">
+        <div class="font-display text-2xl font-bold tracking-tight text-white flex items-center gap-2">
+            CURL UP & DYE
+        </div>
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="text-xs uppercase tracking-widest text-neutral-400 hover:text-brand-gold smooth-transition font-semibold" href="#services">Transparent Menu</a>
+            <a class="text-xs uppercase tracking-widest text-neutral-400 hover:text-brand-gold smooth-transition font-semibold" href="#portfolio">Visual Gallery</a>
+            <a class="text-xs uppercase tracking-widest text-neutral-400 hover:text-brand-gold smooth-transition font-semibold" href="#reviews">Client Validation</a>
+        </div>
+        <a href="#services" class="text-xs uppercase tracking-widest px-5 py-2.5 border border-brand-gold text-brand-gold hover:bg-brand-gold hover:text-black rounded-lg smooth-transition font-bold shadow-lg shadow-brand-gold/5">
+            View Pricing
+        </a>
+    </nav>
+
+    <!-- CINEMATIC HERO SEGMENT -->
+    <section class="relative min-h-[85vh] flex items-center px-6 md:px-16 overflow-hidden bg-neutral-950 pt-20">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1600" class="w-full h-full object-cover opacity-25 grayscale scale-105" alt="Curl Up & Dye Luxury Interior Layout">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#0b0b0b] via-[#0b0b0b]/90 to-transparent"></div>
+        </div>
+        <div class="relative z-10 max-w-3xl flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1 bg-white/5 border border-white/10 rounded-full w-fit animate-fade-in">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-gold animate-pulse"></span>
+                <span class="text-[10px] font-mono text-neutral-300 tracking-widest uppercase">HAIR SALON • BRANSON, MO</span>
+            </div>
+            <h1 class="font-display text-4xl md:text-6xl text-white font-bold leading-tight animate-fade-in delay-1">
+                Define Your<br><span class="text-shimmer italic font-light">Signature Aesthetic.</span>
+            </h1>
+            <p class="text-base md:text-lg text-neutral-400 max-w-xl leading-relaxed捷 animate-fade-in delay-2">
+                Welcome to Curl Up & Dye. Experience bespoke dimensional color transformations, balayage masterclasses, and specialized luxury styling rituals tailored explicitly to you on the Branson strip.
+            </p>
+            <div class="flex flex-wrap gap-4 mt-2 animate-fade-in delay-3">
+                <a href="#services" class="bg-brand-gold text-black px-8 py-4 font-bold text-xs uppercase tracking-widest rounded-lg hover:bg-brand-accent transition-all shadow-xl shadow-brand-gold/10 smooth-transition">
+                    Explore Transparent Rates
+                </a>
+                <a href="tel:+14173346014" class="px-8 py-4 font-bold text-xs uppercase tracking-widest rounded-lg border border-neutral-700 text-white hover:bg-white/5 smooth-transition flex items-center gap-2">
+                    <span class="material-symbols-outlined text-sm">phone</span> Call Studio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE WEAKNESS FIXED SECTION: THE CURATED TRANSPARENT SERVICE PRICE MENU -->
+    <section id="services" class="py-24 px-6 md:px-16 bg-[#131313] border-y border-neutral-800/80">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-xs font-mono text-brand-gold uppercase tracking-widest font-semibold bg-brand-gold/5 px-3 py-1 rounded-full border border-brand-gold/10">Value Transparency</span>
+                <h2 class="font-display text-3xl md:text-4xl text-white font-bold mt-3">The Menu & Rates</h2>
+                <p class="text-neutral-400 text-sm max-w-md mx-auto mt-2">Bespoke pricing architecture designed upfront with zero hidden tiers. Know exactly what you invest in your hair health.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Service Card 1 -->
+                <div class="p-6 bg-[#1c1b1b] rounded-xl border border-neutral-800/60 flex justify-between items-center hover:border-brand-gold/30 smooth-transition group">
+                    <div>
+                        <h4 class="text-white font-semibold text-lg group-hover:text-brand-gold smooth-transition">Signature Tailored Cut</h4>
+                        <p class="text-xs text-neutral-500 mt-1 max-w-xs">Includes thorough premium texture analysis, deep botanical wash, relaxing scalp massage & artisan signature style finish.</p>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-2xl font-bold font-display text-brand-gold block">$85+</span>
+                        <span class="text-[10px] font-mono text-neutral-500">60 Min</span>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="p-6 bg-[#1c1b1b] rounded-xl border border-neutral-800/60 flex justify-between items-center hover:border-brand-gold/30 smooth-transition group">
+                    <div>
+                        <h4 class="text-white font-semibold text-lg group-hover:text-brand-gold smooth-transition">Full Dimensional Balayage</h4>
+                        <p class="text-xs text-neutral-500 mt-1 max-w-xs">Artisanal dynamic hand-painted blending and custom brightening customized completely to match facial structure and skin tones.</p>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-2xl font-bold font-display text-brand-gold block">$210+</span>
+                        <span class="text-[10px] font-mono text-neutral-500">180 Min</span>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="p-6 bg-[#1c1b1b] rounded-xl border border-neutral-800/60 flex justify-between items-center hover:border-brand-gold/30 smooth-transition group">
+                    <div>
+                        <h4 class="text-white font-semibold text-lg group-hover:text-brand-gold smooth-transition">Partial Highlights Grid</h4>
+                        <p class="text-xs text-neutral-500 mt-1 max-w-xs">Targeted placement along frame paths and part lines for dimensional luminosity. Includes custom silver high-gloss overlay.</p>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-2xl font-bold font-display text-brand-gold block">$145+</span>
+                        <span class="text-[10px] font-mono text-neutral-500">120 Min</span>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="p-6 bg-[#1c1b1b] rounded-xl border border-neutral-800/60 flex justify-between items-center hover:border-brand-gold/30 smooth-transition group">
+                    <div>
+                        <h4 class="text-white font-semibold text-lg group-hover:text-brand-gold smooth-transition">Premium Glossing & Blowout</h4>
+                        <p class="text-xs text-neutral-500 mt-1 max-w-xs">Deep cellular conditioning mask locked-in under custom blowdry treatments for unparalleled reflective glass shine results.</p>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-2xl font-bold font-display text-brand-gold block">$120+</span>
+                        <span class="text-[10px] font-mono text-neutral-500">75 Min</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 p-4 bg-neutral-950 border border-neutral-800 rounded-xl text-center">
+                <p class="text-xs text-neutral-400">
+                    <strong class="text-brand-gold">Note on Variations:</strong> Final investments vary based on specific thickness, historical canvas processing tiers, and long-form luxury extension requests. Free accurate consults provided.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIGNATURE PORTFOLIO VISUAL REEL -->
+    <section id="portfolio" class="py-24 px-6 md:px-16 max-w-7xl mx-auto w-full">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 border-b border-neutral-800 pb-6">
+            <div>
+                <h3 class="font-display text-3xl font-bold text-white">The Signature Gallery</h3>
+                <p class="text-neutral-400 text-sm mt-2">Visual verification of exceptional dimensional artistry executed in-house.</p>
+            </div>
+            <span class="text-xs text-neutral-500 font-mono tracking-wider mt-4 md:mt-0">@curlupanddyebranson</span>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="aspect-square bg-neutral-900 border border-neutral-800/60 rounded-xl overflow-hidden group cursor-pointer smooth-transition">
+                <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700 group-hover:scale-110" alt="Bespoke Blonde Work">
+            </div>
+            <div class="aspect-square bg-neutral-900 border border-neutral-800/60 rounded-xl overflow-hidden group cursor-pointer smooth-transition">
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700 group-hover:scale-110" alt="Luxury Hair Detailing Work">
+            </div>
+            <div class="aspect-square bg-neutral-900 border border-neutral-800/60 rounded-xl overflow-hidden group cursor-pointer smooth-transition">
+                <img src="https://images.unsplash.com/photo-1605497746444-ac9da58d440f?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700 group-hover:scale-110" alt="Precision Editorial Cut">
+            </div>
+            <div class="aspect-square bg-neutral-900 border border-neutral-800/60 rounded-xl overflow-hidden group cursor-pointer smooth-transition">
+                <img src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700 group-hover:scale-110" alt="Balayage Process Mapping">
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST TESTIMONIAL FEEDBACK REEL -->
+    <section id="reviews" class="py-20 px-6 md:px-16 bg-neutral-950 border-t border-neutral-800">
+        <div class="max-w-5xl mx-auto text-center">
+            <span class="text-xs font-mono text-brand-gold uppercase tracking-widest font-semibold">Verified Client Experiences</span>
+            <h3 class="font-display text-3xl text-white font-bold mt-2 mb-12">Bespoke Validation</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+                <div class="p-6 bg-[#131313] border border-neutral-800 rounded-xl relative">
+                    <span class="text-5xl font-serif text-white/5 absolute top-2 left-4">“</span>
+                    <p class="text-sm text-neutral-300 relative z-10 leading-relaxed">Absolute technical perfection. Having access to upfront pricing menus allowed me to book my transformation color with total transparency confidence.</p>
+                    <div class="mt-4 flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-brand-gold"></div><span class="text-xs font-bold text-white">Jessica R.</span></div>
+                </div>
+                <div class="p-6 bg-[#131313] border border-neutral-800 rounded-xl relative">
+                    <span class="text-5xl font-serif text-white/5 absolute top-2 left-4">“</span>
+                    <p class="text-sm text-neutral-300 relative z-10 leading-relaxed">The only studio I trust with my blonde processing. Impeccable attention to styling parameters, luxury environment, and incredible service results.</p>
+                    <div class="mt-4 flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-brand-gold"></div><span class="text-xs font-bold text-white">Amanda T.</span></div>
+                </div>
+                <div class="p-6 bg-[#131313] border border-neutral-800 rounded-xl relative">
+                    <span class="text-5xl font-serif text-white/5 absolute top-2 left-4">“</span>
+                    <p class="text-sm text-neutral-300 relative z-10 leading-relaxed">Incredibly simple to navigate the breakdown of treatments. Finding a specialized artisan of this tier online makes visiting an absolute breeze.</p>
+                    <div class="mt-4 flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-brand-gold"></div><span class="text-xs font-bold text-white">Sarah M.</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREMIUM CONVERSION FOOTER BANNER -->
+    <footer class="py-16 px-6 md:px-16 bg-[#0b0b0b] border-t border-neutral-800/60 mt-auto">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-8 max-w-7xl mx-auto w-full">
+            <div>
+                <h4 class="font-display text-2xl text-white font-bold">CURL UP & DYE</h4>
+                <p class="text-xs text-neutral-500 mt-1">Premium Spatial Aesthetics & Dimensional Color Masters — Branson, MO</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-4">
+                <span class="text-xs font-mono text-neutral-400">Connect Immediately:</span>
+                <a href="tel:+14173346014" class="text-sm font-mono text-brand-gold hover:text-white border border-neutral-800 px-5 py-2.5 rounded-xl bg-[#131313] smooth-transition flex items-center gap-2 font-bold shadow-lg shadow-black/50">
+                    <span class="material-symbols-outlined text-sm">call</span> +1-417-334-6014
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
